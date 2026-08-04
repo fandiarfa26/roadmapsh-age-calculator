@@ -1,0 +1,162 @@
+:root {
+  font-family: 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif;
+  color: #1f2933;
+  background-color: #ffffff;
+  line-height: 1.5;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem 1.5rem;
+}
+
+.app-container {
+  width: 100%;
+  max-width: 420px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin: 0 0 1.75rem;
+  text-align: center;
+}
+
+.age-form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 0.875rem;
+}
+
+.form-label {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #323f4b;
+}
+
+.datepicker-wrap {
+  position: relative;
+}
+
+.date-input {
+  width: 100%;
+  padding: 0.9rem 3rem 0.9rem 1rem;
+  font-size: 1.05rem;
+  border: 2px solid #000;
+  border-radius: 10px;
+  background: #ffffff;
+  color: #1f2933;
+  outline: none;
+  transition: box-shadow 0.15s ease;
+}
+
+.date-input:focus {
+  box-shadow: 0 0 0 4px rgba(0, 0, 0, 0.08);
+}
+
+.calendar-icon {
+  position: absolute;
+  top: 50%;
+  right: 1rem;
+  transform: translateY(-50%);
+  color: #52606d;
+  pointer-events: none;
+}
+
+.btn-calculate {
+  width: 100%;
+  padding: 0.9rem 1rem;
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #ffffff;
+  background-color: #323f4b;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.btn-calculate:hover {
+  background-color: #1f2933;
+}
+
+.btn-calculate:focus-visible {
+  outline: 3px solid #000;
+  outline-offset: 2px;
+}
+
+.form-error {
+  margin: 0;
+  font-size: 0.925rem;
+  color: #b00020;
+  font-weight: 500;
+}
+
+.age-result {
+  margin-top: 1.75rem;
+  text-align: center;
+}
+
+.age-result-text {
+  font-size: 1.35rem;
+  margin: 0;
+}
+
+.age-result-text strong {
+  font-weight: 700;
+}
+
+@media (max-width: 480px) {
+  h1 {
+    font-size: 2rem;
+  }
+
+  .age-result-text {
+    font-size: 1.15rem;
+  }
+}
+
+/* Datepicker popup polish */
+.datepicker {
+  font-family: inherit;
+}
+
+.datepicker-dropdown {
+  z-index: 1000;
+}
+
+.datepicker-picker {
+  border: 1px solid #e4e7eb;
+  border-radius: 10px;
+  box-shadow: 0 12px 32px rgba(15, 23, 42, 0.18);
+  overflow: hidden;
+}
+
+.datepicker-controls .button {
+  border-radius: 6px;
+}
+
+.datepicker-view .dow {
+  font-weight: 700;
+}
+
+.datepicker-cell.selected {
+  background-color: #323f4b;
+  color: #ffffff;
+}
+
+.datepicker-cell.selected:hover {
+  background-color: #1f2933;
+}
